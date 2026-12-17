@@ -173,6 +173,7 @@ Verify my certifications on 👉🏻 [Credly](https://www.credly.com/users/chris
 
 #### 2026
 
+- [Certified Kubernetes Security Specialist (CKS)](https://www.credly.com/badges/0d8e60d1-5714-4bff-ae71-b75987bc111d/public_url)
 - [Kubernetes Certified Security Associate (KCSA)](https://www.credly.com/badges/c43fb86c-af98-4e2f-98fe-5c3360a77b98/public_url)
 - [Certified Kubernetes Application Developer (CKAD)](https://www.credly.com/badges/50666933-b41a-424a-9b60-dc4a3bb62659/public_url)
 - [Kubernetes and Cloud Native Associate (KCNA)](https://www.credly.com/badges/87de9051-3542-4d80-a582-9461933177a1/public_url)
